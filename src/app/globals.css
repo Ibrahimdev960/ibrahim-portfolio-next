@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Hex values for direct CSS use (backgrounds, gradients, inline styles) */
+  --ink: #0a0c12;
+  --surface: #11141c;
+  --surface-2: #171b25;
+  --line: rgba(233, 234, 238, 0.09);
+  --fg: #e9eaee;
+  --muted: #9aa0ac;
+  --faint: #6b7180;
+  --brass: #c9a24b;
+  --brass-soft: rgba(201, 162, 75, 0.14);
+
+  /* Space-separated RGB channels so Tailwind /opacity modifiers work */
+  --ink-c: 10 12 18;
+  --surface-c: 17 20 28;
+  --surface-2-c: 23 27 37;
+  --fg-c: 233 234 238;
+  --muted-c: 154 160 172;
+  --faint-c: 107 113 128;
+  --brass-c: 201 162 75;
+}
+
+* {
+  border-color: var(--line);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+body {
+  color: var(--fg);
+  background: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--brass);
+  color: #12100a;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-shell px-6 sm:px-8 lg:px-12;
+  }
+
+  /* Section index + name eyebrow — encodes navigation order, a real sequence */
+  .kicker {
+    @apply flex items-center gap-3 font-mono text-[12px] uppercase tracking-[0.18em] text-faint;
+  }
+  .kicker::before {
+    content: "";
+    @apply h-px w-8 bg-brass/60;
+  }
+
+  .link-underline {
+    background-image: linear-gradient(var(--brass), var(--brass));
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .link-underline:hover {
+    background-size: 100% 1px;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition-colors duration-200;
+  }
+  .btn-primary {
+    @apply bg-brass text-[#12100a] hover:bg-[#d8b461];
+  }
+  .btn-ghost {
+    @apply border border-line text-fg hover:border-brass/60 hover:text-brass;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .grain {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0.04;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .mask-fade-x {
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent,
+      #000 12%,
+      #000 88%,
+      transparent
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      #000 12%,
+      #000 88%,
+      transparent
+    );
+  }
+}
