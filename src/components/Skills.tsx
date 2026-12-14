@@ -9,7 +9,7 @@ export function Skills() {
         index="02"
         kicker="Capabilities"
         title="The stack I build with"
-        lead="Technologies I use in production across client and in-house work — organised by where they sit in the stack."
+        lead="Technologies I use in production across client and in-house work organised by where they sit in the stack."
       />
 
       <div className="mt-14 grid gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-2 lg:grid-cols-3">

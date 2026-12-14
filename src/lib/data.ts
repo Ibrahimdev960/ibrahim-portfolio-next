@@ -1,6 +1,6 @@
 /**
  * Single source of truth for all site content.
- * Every fact here is drawn from Ibrahim Khan's CV — nothing is invented.
+ * Every fact here is drawn from Ibrahim Khan's CV nothing is invented.
  * Fields marked PLACEHOLDER need a real value from Ibrahim before launch.
  */
 
@@ -13,13 +13,13 @@ export const profile = {
   email: "ik2258365@gmail.com",
   phone: "+92 310 1567403",
   github: "https://github.com/Ibrahimdev960",
-  // PLACEHOLDER — no LinkedIn URL was present in the CV. Leave empty to hide the link.
+  // PLACEHOLDER no LinkedIn URL was present in the CV. Leave empty to hide the link.
   linkedin: "",
   cv: "/Ibrahim-Khan-CV.pdf",
   metaDescription:
-    "Ibrahim Khan is a Software Engineer and Full-Stack Developer in Islamabad building production MERN, Next.js and Supabase applications — REST & GraphQL APIs, real-time features and responsive, SEO-friendly interfaces.",
+    "Ibrahim Khan is a Software Engineer and Full-Stack Developer in Islamabad building production MERN, Next.js and Supabase applications REST & GraphQL APIs, real-time features and responsive, SEO-friendly interfaces.",
   valueProp:
-    "A Software Engineering graduate who works across the whole stack — designing database schemas, writing REST and GraphQL APIs, building responsive React interfaces and shipping real-time features. I turn business requirements into maintainable products that reach production.",
+    "A Software Engineering graduate who works across the whole stack designing database schemas, writing REST and GraphQL APIs, building responsive React interfaces and shipping real-time features. I turn business requirements into maintainable products that reach production.",
 };
 
 export const stats = [
@@ -29,10 +29,10 @@ export const stats = [
 ];
 
 export const about = {
-  lead: "Software Engineering graduate and Full-Stack Developer who builds and ships real products — not just prototypes.",
+  lead: "Software Engineering graduate and Full-Stack Developer who builds and ships real products not just prototypes.",
   paragraphs: [
     "I completed my Bachelor of Science in Software Engineering at COMSATS University Islamabad, and I work across the whole stack with the MERN stack, Next.js and Supabase. Day to day that means designing database schemas, writing REST and GraphQL APIs, building responsive React interfaces, and adding real-time features such as in-app chat.",
-    "At AlimcoSoft I've taken products from first concept through to deployment — including travel, government and corporate applications. I care about clean, maintainable code, solving real problems, and working closely with designers and stakeholders to turn requirements into production-ready software.",
+    "At AlimcoSoft I've taken products from first concept through to deployment including travel, government and corporate applications. I care about clean, maintainable code, solving real problems, and working closely with designers and stakeholders to turn requirements into production-ready software.",
     "I'm most interested in end-to-end feature ownership: understanding the problem, modelling the data, designing the API, and building an interface that feels fast and reliable for the people who use it.",
   ],
   approach: [
@@ -42,7 +42,7 @@ export const about = {
     },
     {
       title: "Built for production",
-      body: "Authentication, role-based access, performance tuning and debugging are part of the work — not an afterthought bolted on before launch.",
+      body: "Authentication, role-based access, performance tuning and debugging are part of the work not an afterthought bolted on before launch.",
     },
     {
       title: "Real-time where it matters",
@@ -106,7 +106,7 @@ export const projects: Project[] = [
     year: "AlimcoSoft",
     image: "/projects/wonderlist.jpg",
     summary:
-      "A mobile-first marketplace connecting travelers with verified travel agencies — curated packages, custom trip requests and real-time in-app chat.",
+      "A mobile-first marketplace connecting travelers with verified travel agencies curated packages, custom trip requests and real-time in-app chat.",
     problem:
       "Travelers had no trusted place to compare verified agencies and negotiate custom trips directly. Wonderlist gives both sides a single marketplace with messaging built in.",
     features: [
@@ -121,14 +121,14 @@ export const projects: Project[] = [
   },
   {
     slug: "neeca",
-    title: "NEECA — EVCI & BSS Registration Portal",
+    title: "NEECA EVCI & BSS Registration Portal",
     kind: "Government Web Portal",
     year: "AlimcoSoft",
     image: "/projects/neeca.jpg",
     summary:
       "A registration and forms portal for Pakistan's National Energy Efficiency & Conservation Authority, letting operators register and manage EV charging and battery-swap applications.",
     problem:
-      "A government authority needed a structured, auditable way for operators to submit and track EV Charging Infrastructure (EVCI) and Battery Swap Station (BSS) applications — replacing manual paperwork.",
+      "A government authority needed a structured, auditable way for operators to submit and track EV Charging Infrastructure (EVCI) and Battery Swap Station (BSS) applications replacing manual paperwork.",
     features: [
       "Multi-step application forms with validation",
       "Authentication and application management",
@@ -148,7 +148,7 @@ export const projects: Project[] = [
     summary:
       "A corporate website for a US-based cybersecurity firm offering Zero Trust architecture, identity & access management, and managed security services to federal and enterprise clients.",
     problem:
-      "A security firm needed a credible, fast corporate presence to communicate complex services — Zero Trust, IAM, managed security — to federal and enterprise buyers.",
+      "A security firm needed a credible, fast corporate presence to communicate complex services Zero Trust, IAM, managed security to federal and enterprise buyers.",
     features: [
       "Clear information architecture for complex services",
       "Responsive, performance-focused marketing site",
@@ -166,7 +166,7 @@ export const projects: Project[] = [
     summary:
       "An online jewelry storefront with a built-in inventory management system, built on a modern typed stack.",
     problem:
-      "A jewelry brand needed a storefront that also let the team manage stock — a single system for both the customer-facing shop and back-office inventory.",
+      "A jewelry brand needed a storefront that also let the team manage stock a single system for both the customer-facing shop and back-office inventory.",
     features: [
       "Customer-facing storefront",
       "Built-in inventory management",
@@ -218,7 +218,7 @@ export const projects: Project[] = [
     kind: "Social Media Tool",
     image: "/projects/snapinsta.jpg",
     summary:
-      "A fast Instagram media downloader for reels, stories, photos, videos and IGTV — no login required.",
+      "A fast Instagram media downloader for reels, stories, photos, videos and IGTV no login required.",
     problem:
       "People wanted a quick, no-friction way to save Instagram media without handing over account credentials.",
     features: [
@@ -238,7 +238,7 @@ export const projects: Project[] = [
     summary:
       "A complete e-commerce storefront with product browsing, cart and checkout flow.",
     problem:
-      "A full shopping experience built to practice end-to-end commerce flows — catalog, cart and checkout.",
+      "A full shopping experience built to practice end-to-end commerce flows catalog, cart and checkout.",
     features: ["Product catalog and browsing", "Cart and checkout flow", "Responsive storefront"],
     tags: ["React", "E-commerce", "Open Source"],
     live: "https://ecommerce-web-git-main-abdullah1139s-projects.vercel.app/",
@@ -276,12 +276,12 @@ export const experience: Experience[] = [
     role: "Full-Stack Developer (MERN Stack)",
     company: "AlimcoSoft",
     type: "Remote-first software agency",
-    period: "2024 – 2026",
+    period: "2024 2026",
     location: "Islamabad, Pakistan",
     bullets: [
       "Build and maintain full-stack web applications with React.js, Next.js, Node.js, Express.js and MongoDB across multiple client and in-house projects in parallel.",
-      "Took Wonderlist, a travel marketplace, from initial concept through full development — backend APIs, database design, app screens and real-time in-app chat.",
-      "Moved core services from REST to GraphQL, reducing over-fetching on data-heavy client views and simplifying frontend–backend data flow.",
+      "Took Wonderlist, a travel marketplace, from initial concept through full development backend APIs, database design, app screens and real-time in-app chat.",
+      "Moved core services from REST to GraphQL, reducing over-fetching on data-heavy client views and simplifying frontend backend data flow.",
       "Work directly with designers and stakeholders to turn business requirements into responsive, production-ready UI for government, travel and cybersecurity clients.",
       "Own deployment, debugging and performance tuning across the stack, helping releases ship on time.",
     ],
@@ -292,11 +292,11 @@ export const education = {
   degree: "Bachelor of Science in Software Engineering",
   school: "COMSATS University Islamabad",
   campus: "Abbottabad Campus",
-  period: "2021 – 2025",
+  period: "2021 2025",
   status: "Graduate",
 };
 
-// Honest, CV-sourced strengths — not fabricated certificates.
+// Honest, CV-sourced strengths not fabricated certificates.
 export const highlights = [
   "End-to-end feature ownership",
   "Authentication & role-based access",
@@ -315,7 +315,7 @@ export type Service = {
 export const services: Service[] = [
   {
     title: "Full-Stack Web Development",
-    body: "Complete products from database to interface — schema design, APIs and a polished front end, delivered to production.",
+    body: "Complete products from database to interface schema design, APIs and a polished front end, delivered to production.",
     items: ["MERN stack", "Next.js", "Supabase"],
   },
   {
@@ -330,7 +330,7 @@ export const services: Service[] = [
   },
   {
     title: "Database Design",
-    body: "Data models that match the product — relational or document — with the queries and indexes the app actually needs.",
+    body: "Data models that match the product relational or document with the queries and indexes the app actually needs.",
     items: ["MongoDB", "PostgreSQL", "Supabase"],
   },
 ];

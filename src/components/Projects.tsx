@@ -16,11 +16,11 @@ export function Projects() {
           index="03"
           kicker="Selected Work"
           title="Products shipped to real users"
-          lead="A selection of client and in-house projects — travel, government, corporate and commerce — taken from concept to deployment."
+          lead="A selection of client and in-house projects travel, government, corporate and commerce taken from concept to deployment."
         />
       </div>
 
-      {/* Featured — alternating editorial rows */}
+      {/* Featured alternating editorial rows */}
       <div className="shell mt-16 space-y-20 md:space-y-28">
         {featured.map((p, i) => (
           <article
@@ -33,7 +33,7 @@ export function Projects() {
               <div className="group relative overflow-hidden rounded-2xl border border-line bg-surface">
                 <Image
                   src={p.image}
-                  alt={`${p.title} — screenshot`}
+                  alt={`${p.title} screenshot`}
                   width={960}
                   height={600}
                   className="h-auto w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
@@ -57,7 +57,7 @@ export function Projects() {
               <p className="mt-4 max-w-prose leading-relaxed text-muted">{p.summary}</p>
 
               <p className="mt-5 max-w-prose text-sm leading-relaxed text-faint">
-                <span className="font-medium text-muted">The problem — </span>
+                <span className="font-medium text-muted">The problem </span>
                 {p.problem}
               </p>
 
@@ -108,7 +108,7 @@ export function Projects() {
         ))}
       </div>
 
-      {/* Secondary — tighter grid */}
+      {/* Secondary tighter grid */}
       <div className="shell mt-24">
         <Reveal>
           <h3 className="font-mono text-sm uppercase tracking-[0.18em] text-faint">
@@ -122,7 +122,7 @@ export function Projects() {
                 <div className="relative aspect-[16/10] overflow-hidden border-b border-line">
                   <Image
                     src={p.image}
-                    alt={`${p.title} — screenshot`}
+                    alt={`${p.title} screenshot`}
                     fill
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"

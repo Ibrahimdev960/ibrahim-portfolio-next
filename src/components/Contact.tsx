@@ -60,7 +60,7 @@ export function Contact() {
         index="06"
         kicker="Contact"
         title="Let's build something that ships"
-        lead="Have a project, a role or a question? Send a message and I'll get back to you — usually within a day."
+        lead="Have a project, a role or a question? Send a message and I'll get back to you usually within a day."
       />
 
       <div className="mt-14 grid gap-12 lg:grid-cols-[0.85fr_1.15fr]">
@@ -144,7 +144,7 @@ export function Contact() {
                 Message sent
               </h3>
               <p className="mt-2 max-w-sm text-sm text-muted">
-                Thanks for reaching out — I&apos;ve got your message and will reply soon.
+                Thanks for reaching out I&apos;ve got your message and will reply soon.
               </p>
               <button
                 type="button"

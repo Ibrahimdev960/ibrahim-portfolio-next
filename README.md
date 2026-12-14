@@ -1,4 +1,4 @@
-# Ibrahim Khan — Portfolio
+# Ibrahim Khan Portfolio
 
 A premium, production-ready personal portfolio for **Ibrahim Khan**, Software Engineer & Full-Stack Developer.
 
@@ -16,7 +16,7 @@ Built with **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS**, and **
 
 ```bash
 npm install
-npm run dev     # http://localhost:3000
+npm run dev # http://localhost:3000
 ```
 
 Production:
@@ -28,7 +28,7 @@ npm run start
 
 ## Editing content
 
-All site content lives in **`src/lib/data.ts`** — profile, skills, projects, experience,
+All site content lives in **`src/lib/data.ts`** profile, skills, projects, experience,
 education, services and social links. Every fact is drawn from Ibrahim's CV; nothing is invented.
 Update this one file to change any copy, add projects, or fix links.
 
@@ -48,7 +48,7 @@ cp .env.example .env.local
 
 ## Still needed before launch
 
-- **LinkedIn URL** — not present in the CV. Add it to `profile.linkedin` in `src/lib/data.ts`
+- **LinkedIn URL** not present in the CV. Add it to `profile.linkedin` in `src/lib/data.ts`
   and the LinkedIn links will appear automatically in the contact section and footer.
 
 ## Deploy

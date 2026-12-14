@@ -28,8 +28,8 @@ const siteUrl = "https://ibrahim-portfolio-orcin.vercel.app";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${profile.name} — ${profile.role}`,
-    template: `%s — ${profile.name}`,
+    default: `${profile.name} ${profile.role}`,
+    template: `%s ${profile.name}`,
   },
   description: profile.metaDescription,
   keywords: [
@@ -50,14 +50,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: `${profile.name} — ${profile.role}`,
+    title: `${profile.name} ${profile.role}`,
     description: profile.metaDescription,
-    siteName: `${profile.name} — Portfolio`,
+    siteName: `${profile.name} Portfolio`,
     images: [{ url: "/img/profile.png", width: 335, height: 576, alt: profile.name }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${profile.name} — ${profile.role}`,
+    title: `${profile.name} ${profile.role}`,
     description: profile.metaDescription,
   },
   robots: { index: true, follow: true },

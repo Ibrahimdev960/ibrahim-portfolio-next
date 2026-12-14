@@ -26,7 +26,7 @@ export function Hero() {
 
   return (
     <section id="top" className="relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28">
-      {/* ambient brass glow — the one decorative flourish */}
+      {/* ambient brass glow the one decorative flourish */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-40 right-[-10%] h-[520px] w-[520px] rounded-full opacity-[0.16] blur-[120px]"
@@ -63,7 +63,7 @@ export function Hero() {
             className="mt-5 max-w-xl text-xl leading-relaxed text-muted md:text-2xl"
           >
             Software Engineer &amp; Full-Stack Developer. I design, build and ship
-            full-stack products <span className="text-fg">end to end</span> — from
+            full-stack products <span className="text-fg">end to end</span> from
             database schema to the interface people actually use.
           </motion.p>
 

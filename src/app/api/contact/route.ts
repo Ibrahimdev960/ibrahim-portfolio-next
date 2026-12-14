@@ -18,7 +18,7 @@ function validate(b: Body) {
   if (name.length < 2) errors.name = "Please enter your name.";
   if (!EMAIL_RE.test(email)) errors.email = "Please enter a valid email address.";
   if (message.length < 10)
-    errors.message = "Tell me a little more — at least 10 characters.";
+    errors.message = "Tell me a little more at least 10 characters.";
 
   return { errors, data: { name, email, message } };
 }
@@ -59,7 +59,7 @@ export async function POST(req: Request) {
           from: "Portfolio <onboarding@resend.dev>",
           to: [to],
           reply_to: data.email,
-          subject: `New message from ${data.name} — portfolio`,
+          subject: `New message from ${data.name} portfolio`,
           text: `From: ${data.name} <${data.email}>\n\n${data.message}`,
         }),
       });

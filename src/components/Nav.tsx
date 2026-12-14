@@ -34,7 +34,7 @@ export function Nav() {
         <a
           href="#top"
           className="font-display text-lg font-bold tracking-tight text-fg"
-          aria-label="Ibrahim Khan — home"
+          aria-label="Ibrahim Khan home"
         >
           Ibrahim<span className="text-brass">.</span>
         </a>
